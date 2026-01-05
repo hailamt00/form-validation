@@ -1,14 +1,12 @@
 # Form Validation
 
-Register form with JavaScript validation.
+A responsive registration form with client-side validation.
+
+## Demo
+https://hailamt00.github.io/form-validation/
 
 ## Features
 - Required field validation
-- Email format validation
-- Password match
-- UX feedback
-
-## Tech
-- HTML
-- CSS
-- JavaScript
+- Email format check
+- Password confirmation
+- Responsive design
