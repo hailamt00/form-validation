@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Form Validation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <form id="registerForm" novalidate>
+        <h2>Register</h2>
+
+        <div class="form-control">
+            <label>Username</label>
+            <input type="text" id="username">
+            <small></small>
+        </div>
+
+        <div class="form-control">
+            <label>Email</label>
+            <input type="email" id="email">
+            <small></small>
+        </div>
+
+        <div class="form-control">
+            <label>Password</label>
+            <input type="password" id="password">
+            <small></small>
+        </div>
+
+        <div class="form-control">
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword">
+            <small></small>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
